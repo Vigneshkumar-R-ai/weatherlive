@@ -3,6 +3,8 @@ function App()
 {
   return(
     <form>
+      <h1>hello</h1>
+      <h2>welcome tyo karur</h2>
     <div id='body'>
       <br></br>
       <h2 style={{marginLeft:"370px"}}>Student Application</h2><br></br><br></br>
