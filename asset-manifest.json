@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/weatherlive/static/css/main.b048043c.css",
+    "main.js": "/weatherlive/static/js/main.11975f98.js",
+    "static/js/453.9ee576b5.chunk.js": "/weatherlive/static/js/453.9ee576b5.chunk.js",
+    "index.html": "/weatherlive/index.html",
+    "main.b048043c.css.map": "/weatherlive/static/css/main.b048043c.css.map",
+    "main.11975f98.js.map": "/weatherlive/static/js/main.11975f98.js.map",
+    "453.9ee576b5.chunk.js.map": "/weatherlive/static/js/453.9ee576b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b048043c.css",
+    "static/js/main.11975f98.js"
+  ]
+}
